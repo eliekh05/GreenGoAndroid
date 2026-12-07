@@ -2,7 +2,7 @@
 agp              = "9.5.3"
 kotlin           = "2.5.0"
 activityKtx      = "1.13.0"
-composeBom       = "2026.11.01"
+composeBom       = "2026.12.00"
 okhttp           = "5.5.1"
 osmdroid         = "6.1.20"
 media3           = "1.11.1"
